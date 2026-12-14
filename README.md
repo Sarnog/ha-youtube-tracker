@@ -18,11 +18,11 @@ van die video's als attribuut zodat je ze direct op je dashboard kunt zetten.
 <table>
   <tr>
     <td>Integratie toevoegen:</td>
-    <td><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Sarnog&amp;repository=ha-youtube-tracker&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open a repository inside the Home Assistant Community Store."></a></td>
+    <td><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Sarnog&amp;repository=ha-youtube-tracker&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open this repository in the Marketplace (or HACS on older versions)."></a></td>
   </tr>
 </table>
 
-**Te installeren via HACS als custom repository, of handmatig - zie [Installatie](#installatie).**
+**Te installeren via de Marketplace (HA 2026.11+) of HACS (oudere versies) als eigen repository, of handmatig - zie [Installatie](#installatie).**
 
 ### Wat doet dit
 
@@ -45,7 +45,12 @@ Vereist Home Assistant **2025.6.0** of nieuwer.
 
 ### Installatie
 
-**Via HACS** (aanbevolen): klik de HACS-badge bovenaan dit bestand, of voeg deze
+**Via de Marketplace** (aanbevolen, Home Assistant 2026.11 of nieuwer): klik de badge
+bovenaan dit bestand, of voeg deze repository handmatig toe via **Instellingen >
+Marketplace > Add from link** (rechtsboven), vul deze GitHub-URL in en kies zo nodig
+type "Integratie".
+
+**Via HACS** (Home Assistant ouder dan 2026.11): klik dezelfde badge, of voeg deze
 repository handmatig toe als **custom repository** in HACS (HACS > drie puntjes >
 Aangepaste repositories > deze GitHub-URL, categorie "Integratie").
 
@@ -228,11 +233,11 @@ those videos as an attribute so you can put them straight on your dashboard.
 <table>
   <tr>
     <td>Add integration:</td>
-    <td><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Sarnog&amp;repository=ha-youtube-tracker&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open a repository inside the Home Assistant Community Store."></a></td>
+    <td><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Sarnog&amp;repository=ha-youtube-tracker&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open this repository in the Marketplace (or HACS on older versions)."></a></td>
   </tr>
 </table>
 
-**Install through HACS as a custom repository, or manually - see [Installation](#installation).**
+**Install through the Marketplace (HA 2026.11+) or HACS (older versions) as a custom repository, or manually - see [Installation](#installation).**
 
 ### What this does
 
@@ -255,8 +260,13 @@ Requires Home Assistant **2025.6.0** or newer.
 
 ### Installation
 
-**Through HACS** (recommended): click the HACS badge at the top of this file, or add
-this repository manually as a **custom repository** in HACS (HACS > three dots >
+**Through the Marketplace** (recommended, Home Assistant 2026.11 or newer): click the
+badge at the top of this file, or add this repository manually through **Settings >
+Marketplace > Add from link** (upper-right corner), enter this GitHub URL and pick type
+"Integration" if asked.
+
+**Through HACS** (Home Assistant older than 2026.11): click the same badge, or add this
+repository manually as a **custom repository** in HACS (HACS > three dots >
 Custom repositories > this GitHub URL, category "Integration").
 
 **Manually**, as an alternative:

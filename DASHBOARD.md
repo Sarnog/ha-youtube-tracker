@@ -71,7 +71,7 @@ sensor nog niet bestaat of nog geen gegevens heeft.
 
 ## Variant 2: tegels met knoppen (aanbevolen)
 
-Vereist twee custom cards uit HACS: **config-template-card** en
+Vereist twee custom cards uit de Marketplace (of HACS): **config-template-card** en
 **button-card**.
 
 Dit geeft een raster van tegels met de thumbnail als achtergrond en de titel
@@ -349,7 +349,7 @@ does not exist yet or has no data.
 
 ## Variant 2: tiles with buttons (recommended)
 
-Needs two custom cards from HACS: **config-template-card** and
+Needs two custom cards from the Marketplace (or HACS): **config-template-card** and
 **button-card**.
 
 This gives a grid of tiles with the thumbnail as background and the title on
